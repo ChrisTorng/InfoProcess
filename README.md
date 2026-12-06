@@ -1,8 +1,8 @@
 # InfoProcess
 
-## [eBird 鳥訊快報整理](https://e-bird-christorngs-projects.vercel.app/alerts/)
+## [eBird 鳥訊快報整理](https://christorng.idv.tw/eBird/alerts/)
 
-**eBird 鳥訊快報整理 已移至 [這裡](https://e-bird-christorngs-projects.vercel.app/alerts/)**  
+**eBird 鳥訊快報整理 已移至 [這裡](https://christorng.idv.tw/eBird/alerts/)**  
 
 ## [Clipboard Viewer](https://christorng.idv.tw/InfoProcess/Clipboard/)
 
